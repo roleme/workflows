@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.17.4](https://github.com/roleme/workflows/compare/v2.17.3...v2.17.4) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ruff to v0.17.6 ([#158](https://github.com/roleme/workflows/issues/158)) ([2f752e6](https://github.com/roleme/workflows/commit/2f752e6ada257d4ae3d8c8fdb1225d68e79eede0))
+
 ## [2.17.3](https://github.com/roleme/workflows/compare/v2.17.2...v2.17.3) (2026-11-28)
 
 
