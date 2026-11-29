@@ -75,6 +75,11 @@ on:
         required: false
         type: string
         default: Third-party security findings
+      runs-on:
+        description: Runner label the jobs run on, e.g. a self-hosted runner label
+        required: false
+        type: string
+        default: ubuntu-latest
 
 permissions:
   contents: read
@@ -92,7 +97,7 @@ env:
 jobs:
   osv:
     if: ${{ inputs.osv }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     timeout-minutes: 15
     outputs:
       status: ${{ steps.scan.outputs.status }}
@@ -121,7 +126,7 @@ jobs:
 
   pip-audit:
     if: ${{ inputs.pip-audit != '' }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     timeout-minutes: 15
     outputs:
       status: ${{ steps.scan.outputs.status }}
@@ -156,7 +161,7 @@ jobs:
 
   govulncheck:
     if: ${{ inputs.govulncheck }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     timeout-minutes: 15
     outputs:
       status: ${{ steps.scan.outputs.status }}
@@ -186,7 +191,7 @@ jobs:
 
   trivy:
     if: ${{ inputs.trivy-images != '' }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     timeout-minutes: 20
     permissions:
       contents: read
@@ -253,7 +258,7 @@ jobs:
 
   zizmor:
     if: ${{ inputs.zizmor }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     timeout-minutes: 10
     outputs:
       status: ${{ steps.scan.outputs.status }}
@@ -285,7 +290,7 @@ jobs:
   report:
     if: ${{ always() }}
     needs: [osv, pip-audit, govulncheck, trivy, zizmor]
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     timeout-minutes: 5
     permissions:
       issues: write

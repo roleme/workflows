@@ -64,6 +64,11 @@ on:
         required: false
         type: string
         default: ""
+      runs-on:
+        description: Runner label the jobs run on, e.g. a self-hosted runner label
+        required: false
+        type: string
+        default: ubuntu-latest
     secrets:
       KOMODO_WEBHOOK_SECRET:
         description: HMAC secret for the Komodo stack webhook
@@ -71,7 +76,7 @@ on:
 
 jobs:
   build-and-push:
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     permissions:
       contents: read
       packages: write
