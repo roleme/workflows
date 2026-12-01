@@ -17,13 +17,18 @@ on:
         required: false
         type: string
         default: requirements.txt
+      runs-on:
+        description: Runner label the jobs run on, e.g. a self-hosted runner label
+        required: false
+        type: string
+        default: ubuntu-latest
 
 permissions:
   contents: read
 
 jobs:
   pip-audit:
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

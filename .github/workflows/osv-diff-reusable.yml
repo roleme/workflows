@@ -18,7 +18,13 @@
 name: osv-diff (reusable)
 
 on:
-  workflow_call: {}
+  workflow_call:
+    inputs:
+      runs-on:
+        description: Runner label the jobs run on, e.g. a self-hosted runner label
+        required: false
+        type: string
+        default: ubuntu-latest
 
 permissions:
   contents: read
@@ -32,3 +38,4 @@ jobs:
     uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml@32d3cd482bdadfb38b186c0ad1b031902d55d932 # v2.7.1
     with:
       upload-sarif: false
+      runs-on: ${{ inputs.runs-on }}
