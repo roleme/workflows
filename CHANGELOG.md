@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.18.0](https://github.com/roleme/workflows/compare/v2.17.5...v2.18.0) (2026-12-01)
+
+
+### Features
+
+* runs-on input for reusable workflows ([#160](https://github.com/roleme/workflows/issues/160)) ([b633520](https://github.com/roleme/workflows/commit/b633520ca4366ba10542aeffc9af7d8dd67ff6a5))
+
 ## [2.17.5](https://github.com/roleme/workflows/compare/v2.17.4...v2.17.5) (2026-12-01)
 
 
