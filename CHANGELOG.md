@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.18.2](https://github.com/roleme/workflows/compare/v2.18.1...v2.18.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency zizmor to v1.33.1 ([#170](https://github.com/roleme/workflows/issues/170)) ([e285066](https://github.com/roleme/workflows/commit/e285066a177ee12aa6ab0b2f5fd21567dac8693f))
+
 ## [2.18.1](https://github.com/roleme/workflows/compare/v2.18.0...v2.18.1) (2026-12-02)
 
 
