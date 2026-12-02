@@ -22,6 +22,13 @@
       "matchDepNames": ["!roleme/workflows"],
       "matchUpdateTypes": ["patch", "minor", "digest"],
       "groupName": "dependencies (non-major)"
+    },
+    {
+      "matchDepNames": ["renovate"],
+      "matchUpdateTypes": ["major"],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": false
     }
   ]
 }
