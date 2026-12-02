@@ -92,7 +92,7 @@ env:
   # renovate: datasource=go depName=golang.org/x/vuln
   GOVULNCHECK_VERSION: v1.10.0
   # renovate: datasource=pypi depName=zizmor
-  ZIZMOR_VERSION: 1.33.0
+  ZIZMOR_VERSION: 1.33.1
 
 jobs:
   osv:

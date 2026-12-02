@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # renovate: datasource=pypi depName=zizmor
-ZIZMOR_VERSION=1.33.0
+ZIZMOR_VERSION=1.33.1
 
 format=()
 if [ "${GITHUB_ACTIONS:-}" = "true" ]; then
