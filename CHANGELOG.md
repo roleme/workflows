@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.18.3](https://github.com/roleme/workflows/compare/v2.18.2...v2.18.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update zizmorcore/zizmor-action action to v0.9.2 ([#176](https://github.com/roleme/workflows/issues/176)) ([707f1b7](https://github.com/roleme/workflows/commit/707f1b718319ff1280da16fb1551071758a74dae))
+
 ## [2.18.2](https://github.com/roleme/workflows/compare/v2.18.1...v2.18.2) (2026-12-02)
 
 
