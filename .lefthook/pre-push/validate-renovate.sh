@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # renovate: datasource=npm depName=renovate
-RENOVATE_VERSION=44
+RENOVATE_VERSION=45
 
 config="${CONFIG_FILE:-renovate.json}"
 if [ ! -f "$config" ]; then
