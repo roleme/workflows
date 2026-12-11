@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.1](https://github.com/roleme/workflows/compare/v2.19.0...v2.19.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update astral-sh/setup-uv action to v10.4.1 ([#183](https://github.com/roleme/workflows/issues/183)) ([df2d154](https://github.com/roleme/workflows/commit/df2d15497174fee117d1bbe8a02daf72c1312af6))
+
 ## [2.19.0](https://github.com/roleme/workflows/compare/v2.18.3...v2.19.0) (2026-12-11)
 
 
