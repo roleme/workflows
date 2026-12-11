@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.19.0](https://github.com/roleme/workflows/compare/v2.18.3...v2.19.0) (2026-12-11)
+
+
+### Features
+
+* **deps:** update dependency renovate to v45 ([#171](https://github.com/roleme/workflows/issues/171)) ([409fde0](https://github.com/roleme/workflows/commit/409fde02ec15cdd5c6e9944ab97395d5d6573599))
+
+
+### Bug Fixes
+
+* **deps:** update dependency aquasecurity/trivy to v0.77.0 ([#182](https://github.com/roleme/workflows/issues/182)) ([aa37ae6](https://github.com/roleme/workflows/commit/aa37ae664aca948a44fd19390501752b1def6756))
+
 ## [2.18.3](https://github.com/roleme/workflows/compare/v2.18.2...v2.18.3) (2026-12-04)
 
 
