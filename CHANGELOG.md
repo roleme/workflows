@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.2](https://github.com/roleme/workflows/compare/v2.19.1...v2.19.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#187](https://github.com/roleme/workflows/issues/187)) ([389c3f4](https://github.com/roleme/workflows/commit/389c3f4d48ae5d303354c4ee5dc17b14f452995e))
+
 ## [2.19.1](https://github.com/roleme/workflows/compare/v2.19.0...v2.19.1) (2026-12-11)
 
 
