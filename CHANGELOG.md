@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.4](https://github.com/roleme/workflows/compare/v2.19.3...v2.19.4) (2026-12-13)
+
+
+### Bug Fixes
+
+* **scan:** compare unique Trivy advisory IDs and separate platform-specific noise ([#193](https://github.com/roleme/workflows/issues/193)) ([8b231f2](https://github.com/roleme/workflows/commit/8b231f2e89e4571107120c710b9982fd4d0b797f))
+
 ## [2.19.3](https://github.com/roleme/workflows/compare/v2.19.2...v2.19.3) (2026-12-13)
 
 
