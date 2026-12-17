@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.5](https://github.com/roleme/workflows/compare/v2.19.4...v2.19.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update hadolint/hadolint docker tag to v2.16.1 ([#196](https://github.com/roleme/workflows/issues/196)) ([9e14dd0](https://github.com/roleme/workflows/commit/9e14dd0bdfc5050bd234e2c6460bf3226241a2bb))
+
 ## [2.19.4](https://github.com/roleme/workflows/compare/v2.19.3...v2.19.4) (2026-12-13)
 
 
