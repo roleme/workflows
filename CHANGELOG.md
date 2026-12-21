@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.8](https://github.com/roleme/workflows/compare/v2.19.7...v2.19.8) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update dependencies (non-major) ([#205](https://github.com/roleme/workflows/issues/205)) ([ba019f1](https://github.com/roleme/workflows/commit/ba019f188fa662503418aebaf0fa1e3ed7af5bef))
+
 ## [2.19.7](https://github.com/roleme/workflows/compare/v2.19.6...v2.19.7) (2026-12-20)
 
 
