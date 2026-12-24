@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.9](https://github.com/roleme/workflows/compare/v2.19.8...v2.19.9) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#208](https://github.com/roleme/workflows/issues/208)) ([19c27a6](https://github.com/roleme/workflows/commit/19c27a69837841c979c9331ea174fbad6ff1fcba))
+
 ## [2.19.8](https://github.com/roleme/workflows/compare/v2.19.7...v2.19.8) (2026-12-21)
 
 
