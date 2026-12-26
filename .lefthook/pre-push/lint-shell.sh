@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # renovate: datasource=pypi depName=shellcheck-py
-SHELLCHECK_VERSION=0.11.0.1
+SHELLCHECK_VERSION=0.12.0.1
 
 files=()
 while IFS= read -r -d '' f; do files+=("$f"); done < <(git ls-files -z '*.sh' '*.bash')
