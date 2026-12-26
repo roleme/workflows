@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.10](https://github.com/roleme/workflows/compare/v2.19.9...v2.19.10) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency shellcheck-py to v0.12.0.1 ([#211](https://github.com/roleme/workflows/issues/211)) ([92cf352](https://github.com/roleme/workflows/commit/92cf35231fadce68d87a4959073ec900e918205f))
+
 ## [2.19.9](https://github.com/roleme/workflows/compare/v2.19.8...v2.19.9) (2026-12-24)
 
 
