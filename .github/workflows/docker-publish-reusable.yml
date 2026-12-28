@@ -140,7 +140,7 @@ jobs:
         # Same-repo composite action, referenced fully-qualified (a local
         # `./komodo-deploy` path would resolve against the CALLER's checkout, not
         # this repo). Pinned to the current release SHA.
-        uses: roleme/workflows/komodo-deploy@923653df964146453b815a8397a9e60a99d1fc56 # v2.19.10
+        uses: roleme/workflows/komodo-deploy@8281e5ed581a168254a7d0e4c95b6fa76caead5c # v2.19.11
         with:
           host: ${{ inputs.komodo-host }}
           stack: ${{ inputs.komodo-stack }}
