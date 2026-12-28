@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # renovate: datasource=docker depName=hadolint/hadolint
-HADOLINT_VERSION=v2.16.1
+HADOLINT_VERSION=v2.17.0
 
 config="${CONFIG:-.hadolint.yaml}"
 mount=()
