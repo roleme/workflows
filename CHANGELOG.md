@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.19.13](https://github.com/roleme/workflows/compare/v2.19.12...v2.19.13) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update google/osv-scanner-action action to v2.8.1 ([#220](https://github.com/roleme/workflows/issues/220)) ([70d5d26](https://github.com/roleme/workflows/commit/70d5d26c1529702938345bed72dae75e633aa1cf))
+
 ## [2.19.12](https://github.com/roleme/workflows/compare/v2.19.11...v2.19.12) (2026-12-28)
 
 
